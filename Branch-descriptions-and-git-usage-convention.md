@@ -10,6 +10,3 @@
 * **1.2.5.x-security**: Maintenance branch for 1.2.5.x (only security issues will be added). Compatible Java 5.
 * **1.2.6-security**: Maintenance branch for 1.2.6.x (only security issues will be added). Compatible Java 5.
 
-# Git usage convention. 
-
-No one should push changes directly in any branches. All changes should go through a Pull request.
