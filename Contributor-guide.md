@@ -1,6 +1,6 @@
 The best ways to contribute are by finding and reporting bugs, writing tests for bugs, and improving the documentation. We’re always grateful for patches to Play’s code. Indeed, bug reports with attached patches will get fixed far quickly than those without.
 
-If you want to change the code, be careful follow our design-decisions. Be especially careful not to break compatibility with modules and older versions, or to increase complexity if you don't have a really good reason. See also: [coding-style guide](http://play.lighthouseapp.com/projects/57987/code-style-guide).
+If you want to change the code, be careful follow our design-decisions. Be especially careful not to break compatibility with modules and older versions, or to increase complexity if you don't have a really good reason. See also: [[coding-style guide|Code-style-guide]].
 
 # Process to submit a patch
 
