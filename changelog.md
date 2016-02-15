@@ -1,0 +1,134 @@
+## Play 1.4.2
+
+* [#2008](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2008-error-while-binding-an-enumset) Error while binding an EnumSet 
+* [#2011](https://play.lighthouseapp.com/projects/57987/tickets/2011-support-double-semicolon-escaping-in-evolution-scripts) Support "double semicolon" escaping in evolution scripts 
+* [#2007](https://play.lighthouseapp.com/projects/57987/tickets/2007) JPA classloader issues with precompiled app 
+* [#2014](https://play.lighthouseapp.com/projects/57987/tickets/2014) Message not appear corretly in secure module 
+* [#1939](https://play.lighthouseapp.com/projects/57987/tickets/1939-update-to-groovy-24x) chore(lib): Update to groovy from 2.3.9 to 2.4.5
+* [#1934](https://play.lighthouseapp.com/projects/57987/tickets/1934) feat(controller): Support for non-static controller methods - they are easier to mock/unit-test
+* [#2009](https://play.lighthouseapp.com/projects/57987/tickets/2009) Field name detection in 'attachment' 
+* [#2017](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2017) Use StringBuilder instead of StringBuffer 
+* [#2016](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2016) default value of "XForwardedOverwriteDomainAndPort" setting should be false 
+* [#1979](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1979) Improve performance of Play! 
+
+
+## Play 1.4.1
+
+*Released 30 December 2015*
+
+**Vulnerabilities fixed**
+
+* [20151230-SessionHijack](https://www.playframework.com/security/vulnerability/20151230-SessionHijack) Session hijack
+
+**Other changes**
+
+* Add PATCH support
+* Update to htmlUnit v 2.19
+* Add ability to define enabled ssl protocols
+* Make DB properties configurable
+* Fix putting property to customer DB configuration
+* Add method Plugin.onActionInvocationFinally()
+* Fix javadoc tools errors
+
+## Play 1.4.0
+
+*Released 30 October 2015*
+
+* Compatible Java 7. No longer support for Java 6
+* Upgrade to async-http-client v1.9.31
+* Upgrade to netty 3.10.4
+* Update HtmlUnit to v2.16
+
+## Play 1.3.4
+
+* [#2008]((https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2008-error-while-binding-an-enumset) Error while binding an EnumSet 
+* [#2011](https://play.lighthouseapp.com/projects/57987/tickets/2011-support-double-semicolon-escaping-in-evolution-scripts) Support "double semicolon" escaping in evolution scripts
+* [#2007](https://play.lighthouseapp.com/projects/57987/tickets/2007) JPA classloader issues with precompiled app 
+* [#2014](https://play.lighthouseapp.com/projects/57987/tickets/2014) Message not appear corretly in secure module 
+* [#1934](https://play.lighthouseapp.com/projects/57987/tickets/1934) feat(controller): Support for non-static controller methods - they are easier to mock/unit-test
+* [#2009](https://play.lighthouseapp.com/projects/57987/tickets/2009)  Field name detection in 'attachment' 
+* [#2017](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2017) Use StringBuilder instead of StringBuffer 
+* [#2016](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2016) default value of "XForwardedOverwriteDomainAndPort" setting should be false 
+* [#1979](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1979) Improve performance of Play!
+
+## Play 1.3.3
+
+*Released 30 December 2015*
+
+**Vulnerabilities fixed**
+
+* [20151230-SessionHijack](https://www.playframework.com/security/vulnerability/20151230-SessionHijack) Session hijack
+
+**Other changes**
+
+* Add ability to define enabled ssl protocols
+* Make DB properties configurable
+* Fix putting property to customer DB configuration
+* Add method Plugin.onActionInvocationFinally()
+* Fix javadoc tools errors
+
+## Play 1.3.2
+
+*Released 30 October 2015*
+
+* Add ability to define the timeout in testRunner module
+* Add ability to manually set the VirtualHost of WS
+* Improve performance of Router.reverse()
+* Allow upload a 0B file
+* add '--server' arg to install command commands python to specify just ONE custom repository for module installation
+* Fix redirect to wrong domain and port behind apache
+* Customize JSON rendering by passing the Gson serializer object json render
+* Getting Static Initialization Deadlock in class DataParser dataparser
+* Allow zero-length blobs binder
+* OpenID discovery fails in 1.3.x in some cases openid
+* Problem to run specific tests selenium testrunner tests
+* 500.html template rendering issue
+* play.libs.image.crop don't close the OutputStream image
+
+## Play 1.3.0
+
+*Released 15 January 2015*
+
+* Fixed multiple continuations/await bugs
+* Fixed multiple test bugs (auto-test/async/htmlunit)
+* Numerous libraries upgraded (a.o. netty, hibernate, etc)
+* Numerous i18n fixes
+* Experimental java 8 support (however, hibernate does not support it, so some edge cases might now work)
+* Improved intellij support
+* Multiple databases support
+* Customisable netty pipeline
+* Customisable template name resolving
+* Introduce filters in the plugin API
+* Project documentation viewer in dev mode
+* Improved Job support – added afterRequest() support
+* Improved Mailer
+
+**Migration notes**
+
+* Java 1.5 is no longer supported
+* Modules dependencies resolution change from http://www.playframework.org to https://www.playframework.com
+* Run ‘play deps’ to make sure your dependencies are up-to-date
+
+**Known issues**
+
+* Cobertura does not work
+
+
+## Play 1.2.6.2
+
+*Released 30 December 2015*
+
+**Vulnerabilities fixed**
+
+* [20151230-SessionHijack](https://www.playframework.com/security/vulnerability/20151230-SessionHijack) Session hijack
+
+
+## Play 1.2.5.6
+
+*Released 30 December 2015*
+
+**Vulnerabilities fixed**
+
+* [20151230-SessionHijack](https://www.playframework.com/security/vulnerability/20151230-SessionHijack) Session hijack
+
+
