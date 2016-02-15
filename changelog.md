@@ -1,4 +1,4 @@
-## Play 1.4.2
+## Play 1.4.2 (In progress)
 
 * [#2008](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2008-error-while-binding-an-enumset) Error while binding an EnumSet 
 * [#2011](https://play.lighthouseapp.com/projects/57987/tickets/2011-support-double-semicolon-escaping-in-evolution-scripts) Support "double semicolon" escaping in evolution scripts 
@@ -39,7 +39,7 @@
 * Upgrade to netty 3.10.4
 * Update HtmlUnit to v2.16
 
-## Play 1.3.4
+## Play 1.3.4 (In progress)
 
 * [#2008]((https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2008-error-while-binding-an-enumset) Error while binding an EnumSet 
 * [#2011](https://play.lighthouseapp.com/projects/57987/tickets/2011-support-double-semicolon-escaping-in-evolution-scripts) Support "double semicolon" escaping in evolution scripts
