@@ -41,7 +41,7 @@
 
 ## Play 1.3.4 (In progress)
 
-* [#2008]((https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2008-error-while-binding-an-enumset) Error while binding an EnumSet 
+* [#2008](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2008-error-while-binding-an-enumset) Error while binding an EnumSet 
 * [#2011](https://play.lighthouseapp.com/projects/57987/tickets/2011-support-double-semicolon-escaping-in-evolution-scripts) Support "double semicolon" escaping in evolution scripts
 * [#2007](https://play.lighthouseapp.com/projects/57987/tickets/2007) JPA classloader issues with precompiled app 
 * [#2014](https://play.lighthouseapp.com/projects/57987/tickets/2014) Message not appear corretly in secure module 
