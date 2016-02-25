@@ -15,7 +15,7 @@
 * [#2020](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2020) Avoid multiple creation of new arrays/maps 
 * [#2029](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2029) Upgrade to groovy 2.4.6 
 * [#2027](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2027) Cache method Lang.getLocale() 
-
+* [#2015](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2015) i18n tag only restore the first % character 
 
 ## Play 1.4.1
 
@@ -59,6 +59,7 @@
 * [#2022](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2022) Add missing @Override annotations 
 * [#2020](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2020) Avoid multiple creation of new arrays/maps 
 * [#2027](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2027) Cache method Lang.getLocale() 
+* [#2015](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2015) i18n tag only restore the first % character 
 
 ## Play 1.3.3
 
