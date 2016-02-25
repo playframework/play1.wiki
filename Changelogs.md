@@ -18,6 +18,8 @@
 * [#2015](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2015) i18n tag only restore the first % character 
 * [#2034](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2034) add hibernate-ehcache jar to be able to use ehcache as second level cache
 * [#2026](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2026) Blob: missing methods implemented to support (2nd level) caching
+* [#1947](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Job::withinFilter Only Calls First PlayPlugin Filter It Finds. (Invoker Calls All Filters) 
+* [#1948](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Invoker.Invocation::run executes action once per plugin 
 
 ## Play 1.4.1
 
@@ -64,6 +66,8 @@
 * [#2015](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2015) i18n tag only restore the first % character 
 * [#2034](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2034) add hibernate-ehcache jar to be able to use ehcache as second level cache
 * [#2026](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2026) Blob: missing methods implemented to support (2nd level) caching
+* [#1947](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Job::withinFilter Only Calls First PlayPlugin Filter It Finds. (Invoker Calls All Filters) 
+* [#1948](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Invoker.Invocation::run executes action once per plugin 
 
 ## Play 1.3.3
 
