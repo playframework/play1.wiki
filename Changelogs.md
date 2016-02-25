@@ -21,6 +21,9 @@
 * [#1947](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Job::withinFilter Only Calls First PlayPlugin Filter It Finds. (Invoker Calls All Filters) 
 * [#1948](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Invoker.Invocation::run executes action once per plugin 
 * [#2035](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2035) MakeWS.getString() returning same result on every call 
+* [#2019](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2019) Make method Cache.clear() null-safe 
+* [#2018](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2018) Class caches added 
+* [#2036](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2036) Force secure reverse routes config 
 
 ## Play 1.4.1
 
@@ -70,6 +73,9 @@
 * [#1947](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Job::withinFilter Only Calls First PlayPlugin Filter It Finds. (Invoker Calls All Filters) 
 * [#1948](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/1948) Invoker.Invocation::run executes action once per plugin 
 * [#2035](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2035) MakeWS.getString() returning same result on every call 
+* [#2019](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2019) Make method Cache.clear() null-safe 
+* [#2018](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2018) Class caches added 
+* [#2036](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2036) Force secure reverse routes config
 
 ## Play 1.3.3
 
