@@ -2,6 +2,8 @@
 
 * [#2040](https://play.lighthouseapp.com/projects/57987/tickets/2040-concurrentmodificationexception-in-groovytemplatecompilerendtag) ConcurrentModificationException in GroovyTemplateCompiler.endTag 
 * [#2042](https://play.lighthouseapp.com/projects/57987/tickets/2042) Upgrade dependencies 
+* [#2044](https://play.lighthouseapp.com/projects/57987/tickets/2044) support empty values in validation error arguments 
+
 
 ## Play 1.4.2
 
