@@ -1,6 +1,7 @@
 ## Play 1.4.3 (In progress)
 
 * [#2040](https://play.lighthouseapp.com/projects/57987/tickets/2040-concurrentmodificationexception-in-groovytemplatecompilerendtag) ConcurrentModificationException in GroovyTemplateCompiler.endTag 
+* [#2042](https://play.lighthouseapp.com/projects/57987/tickets/2042) Upgrade dependencies 
 
 ## Play 1.4.2
 
