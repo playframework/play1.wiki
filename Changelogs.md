@@ -2,7 +2,9 @@
 
 * [#2040](https://play.lighthouseapp.com/projects/57987/tickets/2040-concurrentmodificationexception-in-groovytemplatecompilerendtag) ConcurrentModificationException in GroovyTemplateCompiler.endTag 
 * [#2042](https://play.lighthouseapp.com/projects/57987/tickets/2042) Upgrade dependencies 
-* [#2044](https://play.lighthouseapp.com/projects/57987/tickets/2044) support empty values in validation error arguments 
+* [#2044](https://play.lighthouseapp.com/projects/57987/tickets/2044) support empty values in validation error 
+arguments 
+* [#2049](https://play.lighthouseapp.com/projects/57987/tickets/20204944) Some resultsets are not close in Evolutions causing some leak
 
 
 ## Play 1.4.2
