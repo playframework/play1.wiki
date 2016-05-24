@@ -34,6 +34,7 @@ arguments
 * [#2018](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2018) Class caches added 
 * [#2036](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2036) Force secure reverse routes config 
 * [#2039](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2039) Update some libraires
+* [#2037](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2037) use correct encoding in method WSAsync.getString() 
 
 ## Play 1.4.1
 
@@ -86,6 +87,7 @@ arguments
 * [#2019](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2019) Make method Cache.clear() null-safe 
 * [#2018](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2018) Class caches added 
 * [#2036](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2036) Force secure reverse routes config
+* [#2037](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2037) use correct encoding in method WSAsync.getString() 
 
 ## Play 1.3.3
 
