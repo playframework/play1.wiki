@@ -4,8 +4,8 @@
 * [#2042](https://play.lighthouseapp.com/projects/57987/tickets/2042) Upgrade dependencies 
 * [#2044](https://play.lighthouseapp.com/projects/57987/tickets/2044) support empty values in validation error 
 arguments 
-* [#2049](https://play.lighthouseapp.com/projects/57987/tickets/20204944) Some resultsets are not close in Evolutions causing some leak
-
+* [#2049](https://play.lighthouseapp.com/projects/57987/tickets/2049) Some resultsets are not close in Evolutions causing some leak
+* [#2050](https://play.lighthouseapp.com/projects/57987/tickets/2050) Update dep for netty and async-http
 
 ## Play 1.4.2
 
