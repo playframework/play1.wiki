@@ -6,7 +6,7 @@
 arguments 
 * [#2049](https://play.lighthouseapp.com/projects/57987/tickets/2049) Some resultsets are not close in Evolutions causing some leak
 * [#2050](https://play.lighthouseapp.com/projects/57987/tickets/2050) Update dep for netty and async-http
-* [#2051](https://play.lighthouseapp.com/projects/57987/tickets/2051) Avoid to call @Util and @Catch controller methods directly using a http request 
+* [#2051, #1667](https://play.lighthouseapp.com/projects/57987/tickets/2051) Avoid to call @Util and @Catch controller methods directly using a http request 
 
 ## Play 1.4.2
 
