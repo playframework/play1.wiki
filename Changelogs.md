@@ -7,6 +7,8 @@ arguments
 * [#2049](https://play.lighthouseapp.com/projects/57987/tickets/2049) Some resultsets are not close in Evolutions causing some leak
 * [#2050](https://play.lighthouseapp.com/projects/57987/tickets/2050) Update dep for netty and async-http
 * [#2051, #1667](https://play.lighthouseapp.com/projects/57987/tickets/2051) Avoid to call @Util and @Catch controller methods directly using a http request 
+* [#2055](https://play.lighthouseapp.com/projects/57987/tickets/2055) Upgrade dependency joda-time (from 2.9.2 to 2.9.4) 
+* [#2056](https://play.lighthouseapp.com/projects/57987/tickets/2056) Upgrade Groovy to 2.4.7 
 
 ## Play 1.4.2
 
