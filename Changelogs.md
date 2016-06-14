@@ -9,6 +9,9 @@ arguments
 * [#2051, #1667](https://play.lighthouseapp.com/projects/57987/tickets/2051) Avoid to call @Util and @Catch controller methods directly using a http request 
 * [#2055](https://play.lighthouseapp.com/projects/57987/tickets/2055) Upgrade dependency joda-time (from 2.9.2 to 2.9.4) 
 * [#2056](https://play.lighthouseapp.com/projects/57987/tickets/2056) Upgrade Groovy to 2.4.7 
+* [#2057](https://play.lighthouseapp.com/projects/57987/tickets/2057) Remove dependency on commons-collections 
+* [#2052](https://play.lighthouseapp.com/projects/57987/tickets/2052) session.put() works incorrectly with null objects 
+* [#2058](https://play.lighthouseapp.com/projects/57987/tickets/2058) KeyError: 'disable_random_jpda' in application.check_jpda
 
 ## Play 1.4.2
 
