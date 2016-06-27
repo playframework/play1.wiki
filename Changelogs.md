@@ -12,6 +12,7 @@ arguments
 * [#2057](https://play.lighthouseapp.com/projects/57987/tickets/2057) Remove dependency on commons-collections 
 * [#2052](https://play.lighthouseapp.com/projects/57987/tickets/2052) session.put() works incorrectly with null objects 
 * [#2058](https://play.lighthouseapp.com/projects/57987/tickets/2058) KeyError: 'disable_random_jpda' in application.check_jpda
+* [#984](https://github.com/playframework/play1/issues/984) Play framework should log every time when application restart happens (in dev mode)
 
 ## Play 1.4.2
 
