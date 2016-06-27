@@ -13,6 +13,9 @@ arguments
 * [#2052](https://play.lighthouseapp.com/projects/57987/tickets/2052) session.put() works incorrectly with null objects 
 * [#2058](https://play.lighthouseapp.com/projects/57987/tickets/2058) KeyError: 'disable_random_jpda' in application.check_jpda
 * [#984](https://github.com/playframework/play1/issues/984) Play framework should log every time when application restart happens (in dev mode)
+* [#982](https://github.com/playframework/play1/issues/982) `play build-module` command should exit with error code if build failed
+* fix UnexpectedException.getErrorDescription(): write error message in any case
+
 
 ## Play 1.4.2
 
