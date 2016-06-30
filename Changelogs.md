@@ -15,6 +15,7 @@ arguments
 * [#984](https://github.com/playframework/play1/issues/984) Play framework should log every time when application restart happens (in dev mode)
 * [#982](https://github.com/playframework/play1/issues/982) `play build-module` command should exit with error code if build failed
 * fix UnexpectedException.getErrorDescription(): write error message in any case
+* [#2059](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2059) Rework place of release note of documentation 
 
 
 ## Play 1.4.2
