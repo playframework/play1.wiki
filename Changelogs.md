@@ -17,6 +17,7 @@ arguments
 * fix UnexpectedException.getErrorDescription(): write error message in any case
 * [#2059](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2059) Rework place of release note of documentation 
 * Upgrade Apache Ant 1.9.6 -> 1.9.7
+* [#987](https://github.com/playframework/play1/pull/987) Don't swallow exceptions in binder
 
 ## Play 1.4.2
 
