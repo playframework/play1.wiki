@@ -19,6 +19,7 @@ arguments
 * Upgrade Apache Ant 1.9.6 -> 1.9.7
 * [#987](https://github.com/playframework/play1/pull/987) Don't swallow exceptions in binder
 * [#2048](https://play.lighthouseapp.com/projects/57987-play-framework/tickets/2048) upgrade to cglib 3.2.2 
+* [#986](https://github.com/playframework/play1/issues/986) Update selenium to 2.53
 
 
 ## Play 1.4.2
