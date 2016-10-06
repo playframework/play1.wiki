@@ -1,5 +1,8 @@
 ## Play 1.4.4 (In progress)
 
+* [#1005](https://github.com/playframework/play1/issues/1005) feat(fixture): add id/type in log when loading a fixture file throw exception
+* [#1007](https://github.com/playframework/play1/pull/1007) Calculate template rendering time, so it can be logged/profiled #1007
+
 ## Play 1.4.3
 
 * [#2040](https://play.lighthouseapp.com/projects/57987/tickets/2040-concurrentmodificationexception-in-groovytemplatecompilerendtag) ConcurrentModificationException in GroovyTemplateCompiler.endTag 
