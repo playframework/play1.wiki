@@ -2,6 +2,11 @@
 
 * [#1005](https://github.com/playframework/play1/issues/1005) feat(fixture): add id/type in log when loading a fixture file throw exception
 * [#1007](https://github.com/playframework/play1/pull/1007) Calculate template rendering time, so it can be logged/profiled #1007
+* [#1009](https://github.com/playframework/play1/pull/1009) fix(templates): not log error and exception when compiling a template with a non GroovyInlineTag 
+* [#1014](https://github.com/playframework/play1/pull/1014) chore(travis): fix buffer overflow exception
+*  fix h2.jar binary 
+* [#995](https://github.com/playframework/play1/pull/995) use hamcrest-all 1.3 instead of hamcrest-core 1.3 
+* [#1011](https://github.com/playframework/play1/pull/1011) upgrade to cglib 3.2.4 
 
 ## Play 1.4.3
 
