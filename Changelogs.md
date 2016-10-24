@@ -9,6 +9,7 @@
 * [#1011](https://github.com/playframework/play1/pull/1011) upgrade to cglib 3.2.4 
 * [#1008](https://github.com/playframework/play1/pull/1008) fix(ConfigurationChangeWatcherPlugin): initialized configLastModified on application start 
 * [#2066](https://play.lighthouseapp.com/projects/57987/tickets/2066) fix open file on 500 error pages for modules
+* [#998](https://github.com/playframework/play1/pull/998)] fix(router): allow to have space when defining static args in routes
 
 ## Play 1.4.3
 
