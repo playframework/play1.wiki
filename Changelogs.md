@@ -10,7 +10,11 @@
 * [#1008](https://github.com/playframework/play1/pull/1008) fix(ConfigurationChangeWatcherPlugin): initialized configLastModified on application start 
 * [#2066](https://play.lighthouseapp.com/projects/57987/tickets/2066) fix open file on 500 error pages for modules
 * [#998](https://github.com/playframework/play1/pull/998) fix(router): allow to have space when defining static args in routes
-* [#1025](https://github.com/playframework/play1/pull/1025) fix(DB): aDetect changed for JNDI datasource which using jndi: prefix
+* [#1025](https://github.com/playframework/play1/pull/1025) fix(DB): Detect changed for JNDI datasource which using jndi: prefix
+* [#2068](https://play.lighthouseapp.com/projects/57987/tickets/2068) chore(lib): dependency upgrade: joda-time (2.9.4 -->> 2.9.5)
+* [#1024](https://github.com/playframework/play1/pull/1024) Default application.path to working directory
+[#2068] 
+
 
 ## Play 1.4.3
 
