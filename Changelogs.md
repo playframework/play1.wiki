@@ -10,6 +10,7 @@
 * [#1008](https://github.com/playframework/play1/pull/1008) fix(ConfigurationChangeWatcherPlugin): initialized configLastModified on application start 
 * [#2066](https://play.lighthouseapp.com/projects/57987/tickets/2066) fix open file on 500 error pages for modules
 * [#998](https://github.com/playframework/play1/pull/998) fix(router): allow to have space when defining static args in routes
+* [#1025](https://github.com/playframework/play1/pull/1025) fix(DB): aDetect changed for JNDI datasource which using jndi: prefix
 
 ## Play 1.4.3
 
