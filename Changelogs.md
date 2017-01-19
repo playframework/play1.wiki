@@ -13,7 +13,15 @@
 * [#1025](https://github.com/playframework/play1/pull/1025) fix(DB): Detect changed for JNDI datasource which using jndi: prefix
 * [#2068](https://play.lighthouseapp.com/projects/57987/tickets/2068) chore(lib): dependency upgrade: joda-time (2.9.4 -->> 2.9.5)
 * [#1024](https://github.com/playframework/play1/pull/1024) Default application.path to working directory
-[#2068] 
+
+
+* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+
+
+
 
 
 ## Play 1.4.3
