@@ -14,11 +14,19 @@
 * [#2068](https://play.lighthouseapp.com/projects/57987/tickets/2068) chore(lib): dependency upgrade: joda-time (2.9.4 -->> 2.9.5)
 * [#1024](https://github.com/playframework/play1/pull/1024) Default application.path to working directory
 
+* [#1090](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+* [#2074](https://github.com/playframework/play1/issues/2074) Dependency upgrade: joda-time (2.9.6 -> 2.9.7)
+* [#983](https://github.com/playframework/play1/issues/983) feat(DependenciesManager): sync option should be ON by default. 
+* [#1067](https://github.com/playframework/play1/issues/1067) test(tag): add demo and test for used of #{set} and #{get}
 
-* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
-* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
-* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
-* [#1090 ](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+
+
+* [#1090](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+* [#1090](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+* [#1090](https://github.com/playframework/play1/issues/1090 ) Fix performance issue in classloader
+
+
+
 
 
 
