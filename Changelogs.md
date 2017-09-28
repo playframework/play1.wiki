@@ -7,7 +7,7 @@
 * [#1115](https://github.com/playframework/play1/issues/1115): Fix javadoc warning documentation
 * [#1113](https://github.com/playframework/play1/issues/1113): Upgrade Hibernate to 5.x
 * [#1112](https://github.com/playframework/play1/issues/1112): Allow to limit the size of whole request or the size of one uploaded file in a request.
-* [#1111](https://github.com/playframework/play1/issues/#1111): Websockets documentation
+* [#1111](https://github.com/playframework/play1/issues/1111): Websockets documentation
 * [#1105](https://github.com/playframework/play1/issues/1105): Play calls action method in parent class instead of child class
 * [#1103](https://github.com/playframework/play1/issues/1103): Make it possible to exclude DocViewer in dev mode 
 * [#1100](https://github.com/playframework/play1/issues/1100): Add support for non-static @Before and @After methods
