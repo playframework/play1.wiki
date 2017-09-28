@@ -1,7 +1,7 @@
 ## Play 1.5.0
 
 * [#1162](https://github.com/playframework/play1/issues/1162): Play should search play.plugins descriptor in application path
-* [#1145](https://github.com/playframework/play1/issues/1145)[#1126](https://github.com/playframework/play1/issues/1126): Fix problem of module installation
+* [#1145](https://github.com/playframework/play1/issues/1145), [#1126](https://github.com/playframework/play1/issues/1126): Fix problem of module installation
 * [#1142](https://github.com/playframework/play1/issues/1142): Make names of modules short (without version number)
 * [#1137](https://github.com/playframework/play1/issues/1137): Make it possible to load plugins from single `play.plugins`
 * [#1115](https://github.com/playframework/play1/issues/1115): Fix javadoc warning documentation
