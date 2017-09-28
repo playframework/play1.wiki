@@ -31,7 +31,7 @@
 
 ## Play 1.4.5
 
-* [#1145](https://github.com/playframework/play1/issues/1145)[#1126](https://github.com/playframework/play1/issues/1126): Fix problem of module installation
+* [#1145](https://github.com/playframework/play1/issues/1145), [#1126](https://github.com/playframework/play1/issues/1126): Fix problem of module installation
 
 ## Play 1.4.4
 
