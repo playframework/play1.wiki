@@ -20,11 +20,24 @@
 * [#2125](https://play.lighthouseapp.com/projects/57987/tickets/2125): testLogLevelsAndLog4jConfig TIMEOUT waitFor 'I am a debug message' tests
 * [#2089](https://play.lighthouseapp.com/projects/57987/tickets/2089): Upgrade dependencies dependencies libraries libs
 * [#2124](https://play.lighthouseapp.com/projects/57987/tickets/2124): Import Error: No module named unittest pythons
-* [#2126](https://play.lighthouseapp.com/projects/57987/tickets/2126): MessagesTest.class testMessageInAnotherLanguage test testing testrunner tests
+* [#1188](https://github.com/playframework/play1/pull/1188), [#2126](https://play.lighthouseapp.com/projects/57987/tickets/2126): MessagesTest.class testMessageInAnotherLanguage test testing testrunner tests
 * [#2123](https://play.lighthouseapp.com/projects/57987/tickets/2123): framework\build.xml:264: Execute failed: java.io.IOException: Cannot run program "python": CreateProcess error=2 python
 * [#2130](https://play.lighthouseapp.com/projects/57987/tickets/2130): remove annoying log messages from autotest logs tests
 * [#2131](https://play.lighthouseapp.com/projects/57987/tickets/2131): update travis for new worker test testing tests
 * [#2079](https://play.lighthouseapp.com/projects/57987/tickets/2079): dependencies install on windows fails if yml defines source and target the same dependencies files
+* [#1191](https://github.com/playframework/play1/pull/1191): Fix deps documentation
+* [#1190](https://github.com/playframework/play1/pull/1190): create a default constructor for `play.mvc.results.Forbidden`
+* [#2123, #1187](https://github.com/playframework/play1/issues/2123): Cannot run program "python": CreateProcess error=2
+* [#1180](https://github.com/playframework/play1/pull/1180): Make it possible to change session store implementation
+* [#1161](https://github.com/playframework/play1/pull/1161): search play.plugins descriptor in application path
+* [#1159](https://github.com/playframework/play1/pull/1159), [#2089](https://play.lighthouseapp.com/projects/57987/tickets/2089): upgrade bouncycastle
+* [#1155](https://github.com/playframework/play1/pull/1155): fix loaded entity classes in hibernate from #1114
+* [#1152](https://github.com/playframework/play1/pull/1152):finds classes in precompiled folder too
+* [#1144](https://github.com/playframework/play1/pull/1144): use "application.statusKey" instead of "application.secret"
+* [#1142 ](https://github.com/playframework/play1/pull/1142): use "application.statusKey" instead of "application.secret"
+* [#2121](https://play.lighthouseapp.com/projects/57987/tickets/2121): JPABase.equals() invokes _key() before checking null/ref equality 
+* [#2120](https://play.lighthouseapp.com/projects/57987/tickets/2120):dd support for (special) hibernate properties through application
+* [#1138](https://github.com/playframework/play1/pull/1138): Make it possible to load plugins from single `play.plugins` file
 
 ## Play 1.4.5
 
